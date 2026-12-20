@@ -1,7 +1,7 @@
 # Moses Panganiban — Portfolio
 
 Personal portfolio of **Moses Anghelo V. Panganiban**, BS Computer Science student at CIIT.
-Live site: https://selobanvill.github.io/Personal_portfolio_website/
+Live site: [https://selobanvill.github.io/Personal_portfolio_website/](https://selobanvill.github.io/PORTFOLIO-WEBSITE-12-20-26-Moses-Panganiban/)
 
 A dark, maroon-accented static site built with plain HTML, CSS, and JavaScript and hosted on GitHub Pages.
 
