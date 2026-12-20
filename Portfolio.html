@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Projects | Moses Panganiban</title>
+  <meta name="description" content="Moses Anghelo V. Panganiban: BS Computer Science student at CIIT building Android, web, and desktop applications." />
+  <meta name="theme-color" content="#0b0d10" />
+  <meta property="og:title" content="Moses Panganiban | Portfolio" />
+  <meta property="og:description" content="Moses Anghelo V. Panganiban: BS Computer Science student at CIIT building Android, web, and desktop applications." />
+  <meta property="og:image" content="Assets/Images/profile-square.jpg" />
+  <link rel="icon" href="Assets/Images/profile-square.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="Assets/Style.css">
+  <script defer src="Assets/Script.js"></script>
+</head>
+<body class="theme-dark">
+  <header class="nav-wrap">
+    <a class="brand" href="index.html"><span class="brand-mark">MP</span><span>Moses Anghelo V. Panganiban<small>Computer Science Student</small></span></a>
+    <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="nav" aria-label="Main"><ul class="nav-list"><li><a href="index.html" class="nav-link">Home</a></li><li><a href="About.html" class="nav-link">About</a></li><li><a href="Portfolio.html" class="nav-link active" aria-current="page">Projects</a></li><li><a href="Experience.html" class="nav-link">Experience</a></li><li><a href="Achievements.html" class="nav-link">Achievements</a></li><li><a href="Contact.html" class="nav-link">Contact</a></li></ul></nav>
+  </header>
+  <main id="page" class="page fade-in">
+    <h1 class="page-title">Projects</h1>
+    <p class="page-sub">A selection of apps, systems, and builds from college and senior high. Click any project to see screenshots and details.</p>
+    <section class="panel">
+      <div class="filters" role="toolbar" aria-label="Filter projects">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="mobile">Mobile</button>
+        <button class="filter" data-filter="web">Web</button>
+        <button class="filter" data-filter="desktop">Desktop</button>
+        <button class="filter" data-filter="systems">C++ &amp; Java</button>
+        <button class="filter" data-filter="hardware">Hardware</button>
+        <button class="filter" data-filter="design">Games &amp; 3D</button>
+      </div>
+      <div class="work-grid">
+        <article class="project-card reveal reveal-d1" data-project="foundit" data-cat="mobile" tabindex="0" role="button" aria-label="Open FoundIt details">
+          <div class="thumb"><img src="Assets/Images/foundit-cover.jpg" alt="FoundIt" loading="lazy"><span class="badge hot">Featured</span></div>
+          <div class="body"><h3>FoundIt</h3><p>Campus lost-and-found Android app with 2FA, live alerts, ownership claims, and a points-and-rewards system.</p><div class="meta"><span>Kotlin · Supabase</span><b>View details →</b></div></div>
+        </article>
+        <article class="project-card reveal reveal-d2" data-project="ggs" data-cat="web" tabindex="0" role="button" aria-label="Open GGS: Global Game Sportlist details">
+          <div class="thumb"><img src="Assets/Images/ggs-leaderboard.jpg" alt="GGS: Global Game Sportlist" loading="lazy"><span class="badge">Web</span></div>
+          <div class="body"><h3>GGS: Global Game Sportlist</h3><p>Sports session tracker with personal dashboards, public leaderboards, and per-sport stats.</p><div class="meta"><span>PHP · MySQL</span><b>View details →</b></div></div>
+        </article>
+        <article class="project-card reveal reveal-d3" data-project="acct" data-cat="web" tabindex="0" role="button" aria-label="Open AccuBalance Accounting System details">
+          <div class="thumb"><img src="Assets/Images/acct-dashboard.jpg" alt="AccuBalance Accounting System" loading="lazy"><span class="badge">Web</span></div>
+          <div class="body"><h3>AccuBalance Accounting System</h3><p>Web-based accounting system that builds the trial balance and all four financial statements from journal entries.</p><div class="meta"><span>JavaScript · Supabase</span><b>View details →</b></div></div>
+        </article>
+        <article class="project-card reveal reveal-d1" data-project="glitchwayve" data-cat="web" tabindex="0" role="button" aria-label="Open GlitchWayve: CIIT Student Dashboard details">
+          <div class="thumb"><img src="Assets/Images/gw-finder.jpg" alt="GlitchWayve: CIIT Student Dashboard" loading="lazy"><span class="badge">Web</span></div>
+          <div class="body"><h3>GlitchWayve: CIIT Student Dashboard</h3><p>Campus services dashboard for both CIIT buildings, with a service finder, FAQ chatbot, Carehub check-ins, and more.</p><div class="meta"><span>HCI · Supabase</span><b>View details →</b></div></div>
+        </article>
+        <article class="project-card reveal reveal-d2" data-project="sems" data-cat="desktop" tabindex="0" role="button" aria-label="Open Student Enrollment System details">
+          <div class="thumb"><img src="Assets/Images/sems-dashboard.jpg" alt="Student Enrollment System" loading="lazy"><span class="badge">Desktop</span></div>
+          <div class="body"><h3>Student Enrollment System</h3><p>Java Swing desktop app for students, subjects, enrollments, and automatic grade and GWA computation.</p><div class="meta"><span>Java · Supabase</span><b>View details →</b></div></div>
+        </article>
+        <article class="project-card reveal reveal-d3" data-project="movie" data-cat="systems" tabindex="0" role="button" aria-label="Open Movie Rental System details">
+          <div class="thumb"><img src="Assets/Images/movie-menu.jpg" alt="Movie Rental System" loading="lazy"><span class="badge">C++</span></div>
+          <div class="body"><h3>Movie Rental System</h3><p>C++ data-structures project with sorting, searching, a rental queue, and a binary-tree view.</p><div class="meta"><span>C++ · DSA</span><b>View details →</b></div></div>
+        </article>
+        <article class="project-card reveal reveal-d1" data-project="heroes" data-cat="web" tabindex="0" role="button" aria-label="Open Tracking My Heroes details">
+          <div class="thumb"><img src="Assets/Images/hackathon-cert.jpg" alt="Tracking My Heroes" loading="lazy"><span class="badge">Hackathon</span></div>
+          <div class="body"><h3>Tracking My Heroes</h3><p>Gamified student ranking platform built in 48 hours at CIIT Hackathon Jam 2026.</p><div class="meta"><span>Team Bit-Log</span><b>View details →</b></div></div>
+        </article>
+        <article class="project-card reveal reveal-d2" data-project="travel" data-cat="systems" tabindex="0" role="button" aria-label="Open Travel Expense Calculator details">
+          <div class="thumb"><img src="Assets/Images/travel-1.jpg" alt="Travel Expense Calculator" loading="lazy"><span class="badge">Java</span></div>
+          <div class="body"><h3>Travel Expense Calculator</h3><p>Java console app that tracks trip costs against a budget, with editable expenses.</p><div class="meta"><span>Java</span><b>View details →</b></div></div>
+        </article>
+        <article class="project-card reveal reveal-d3" data-project="cppbank" data-cat="systems" tabindex="0" role="button" aria-label="Open Banking System Simulation details">
+          <div class="thumb"><img src="Assets/Images/cpp-bank-1.jpg" alt="Banking System Simulation" loading="lazy"><span class="badge">C++</span></div>
+          <div class="body"><h3>Banking System Simulation</h3><p>PIN-protected C++ banking simulation with deposits, withdrawals, and an attempt limit.</p><div class="meta"><span>C++</span><b>View details →</b></div></div>
+        </article>
+        <article class="project-card reveal reveal-d1" data-project="trivia" data-cat="design" tabindex="0" role="button" aria-label="Open Educational Trivia Game details">
+          <div class="thumb"><img src="Assets/Images/pixelgame.png" alt="Educational Trivia Game" loading="lazy"><span class="badge">Game</span></div>
+          <div class="body"><h3>Educational Trivia Game</h3><p>Grade 12 capstone game for Grades 4 to 12 with progressive difficulty. Won Best in Capstone.</p><div class="meta"><span>GDevelop</span><b>View details →</b></div></div>
+        </article>
+        <article class="project-card reveal reveal-d2" data-project="arduino" data-cat="hardware" tabindex="0" role="button" aria-label="Open Arduino Projects details">
+          <div class="thumb"><img src="Assets/Images/arduino-moisture.jpg" alt="Arduino Projects" loading="lazy"><span class="badge">Hardware</span></div>
+          <div class="body"><h3>Arduino Projects</h3><p>Noise-detecting library alarm and a moisture indicator built with sensors and an Arduino Uno.</p><div class="meta"><span>Arduino</span><b>View details →</b></div></div>
+        </article>
+        <article class="project-card reveal reveal-d3" data-project="modelling" data-cat="design" tabindex="0" role="button" aria-label="Open 3D Modelling details">
+          <div class="thumb"><img src="Assets/Images/3d-room.jpg" alt="3D Modelling" loading="lazy"><span class="badge">3D</span></div>
+          <div class="body"><h3>3D Modelling</h3><p>Rooms, figures, and objects modelled for our 3D Modelling subject.</p><div class="meta"><span>Blender</span><b>View details →</b></div></div>
+        </article>
+        <article class="project-card reveal reveal-d1" data-project="carnival" data-cat="hardware" tabindex="0" role="button" aria-label="Open Physics Carnival details">
+          <div class="thumb"><img src="Assets/Images/p6.png" alt="Physics Carnival" loading="lazy"><span class="badge">STEM</span></div>
+          <div class="body"><h3>Physics Carnival</h3><p>Working miniature carnival built with motors to demonstrate the physics of each ride.</p><div class="meta"><span>Prototype</span><b>View details →</b></div></div>
+        </article>
+        <article class="project-card reveal reveal-d2" data-project="schoolbank" data-cat="systems" tabindex="0" role="button" aria-label="Open School Banking System details">
+          <div class="thumb"><img src="Assets/Images/banking.png" alt="School Banking System" loading="lazy"><span class="badge">System</span></div>
+          <div class="body"><h3>School Banking System</h3><p>Grade 11 system linking each student ID to a personal, password-protected account.</p><div class="meta"><span>Grade 11</span><b>View details →</b></div></div>
+        </article>
+      </div>
+    </section>
+
+    <footer class="foot">
+      <div>© <span id="year"></span> Moses Anghelo V. Panganiban</div>
+      <div class="socials"><a href="https://github.com/selobanvill" target="_blank" rel="noopener">GitHub</a><a href="https://www.facebook.com/mosesanghelo.panganiban" target="_blank" rel="noopener">Facebook</a><a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=mosespanganiban1224@gmail.com" target="_blank" rel="noopener">Email</a></div>
+    </footer>
+  </main>
+
+  <div id="modal" class="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <button id="modal-close" class="modal-close" aria-label="Close">✕</button>
+      <h3 id="modal-title"></h3>
+      <p id="modal-sub" class="modal-sub"></p>
+      <div id="modal-gallery" class="gallery"></div>
+      <div id="modal-desc" class="modal-desc"></div>
+      <div id="modal-tags" class="chips"></div>
+      <div id="modal-actions" class="modal-actions"></div>
+    </div>
+  </div>
+</body>
+</html>

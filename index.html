@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Moses Panganiban | Portfolio</title>
+  <meta name="description" content="Moses Anghelo V. Panganiban: BS Computer Science student at CIIT building Android, web, and desktop applications." />
+  <meta name="theme-color" content="#0b0d10" />
+  <meta property="og:title" content="Moses Panganiban | Portfolio" />
+  <meta property="og:description" content="Moses Anghelo V. Panganiban: BS Computer Science student at CIIT building Android, web, and desktop applications." />
+  <meta property="og:image" content="Assets/Images/profile-square.jpg" />
+  <link rel="icon" href="Assets/Images/profile-square.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="Assets/Style.css">
+  <script defer src="Assets/Script.js"></script>
+</head>
+<body class="theme-dark">
+  <header class="nav-wrap">
+    <a class="brand" href="index.html"><span class="brand-mark">MP</span><span>Moses Anghelo V. Panganiban<small>Computer Science Student</small></span></a>
+    <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="nav" aria-label="Main"><ul class="nav-list"><li><a href="index.html" class="nav-link active" aria-current="page">Home</a></li><li><a href="About.html" class="nav-link">About</a></li><li><a href="Portfolio.html" class="nav-link">Projects</a></li><li><a href="Experience.html" class="nav-link">Experience</a></li><li><a href="Achievements.html" class="nav-link">Achievements</a></li><li><a href="Contact.html" class="nav-link">Contact</a></li></ul></nav>
+  </header>
+  <main id="page" class="page fade-in">
+    <section class="hero">
+      <div class="hero-left">
+        <div class="status"><i></i> Open to internships &amp; entry-level roles</div>
+        <p class="hello">Hi, I'm <b>Moses Panganiban</b>, a BS Computer Science student at CIIT.</p>
+        <h1 class="headline">"The key is <span class="accent">Persistence</span> and <span class="accent">Consistency</span>"</h1>
+        <p class="sub">I'm a hardworking student dedicated to technology and to growing as a developer. I write Java, Python, Kotlin, and web code, and I've built Android, web, and desktop apps. I also bring real-world experience from IT support at Manila City Hall and records work for my barangay.</p>
+        <div class="cta-row">
+          <a href="Portfolio.html" class="btn btn-primary">View my projects</a>
+          <a href="Assets/Files/Resume_Moses_Panganiban.pdf" class="btn btn-ghost" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0 5-5m-5 5-5-5M5 21h14"/></svg> Download résumé</a>
+        </div>
+        <div class="meta-widgets">
+          <div class="stat-card"><div class="stat-num" data-target="14">0</div><div class="stat-label">Projects</div></div>
+          <div class="stat-card"><div class="stat-num" data-target="6">0</div><div class="stat-label">Certifications</div></div>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="device-card float">
+          <img src="Assets/Images/profile-square.jpg" alt="Photo of Moses Panganiban" />
+          <div class="tag">BS Computer Science · <span>CIIT</span></div>
+          <div class="glow"></div>
+        </div>
+        <div class="skill-widgets">
+          <div class="skill"><label>HTML / CSS / JavaScript</label><div class="skill-bar" data-percent="90"><div></div></div></div>
+          <div class="skill"><label>Java</label><div class="skill-bar" data-percent="84"><div></div></div></div>
+          <div class="skill"><label>Python</label><div class="skill-bar" data-percent="78"><div></div></div></div>
+          <div class="skill"><label>C++</label><div class="skill-bar" data-percent="76"><div></div></div></div>
+          <div class="chips stack"><span class="chip plain">Kotlin</span><span class="chip plain">PHP</span><span class="chip plain">SQL</span><span class="chip plain">Supabase</span><span class="chip plain">Git &amp; GitHub</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel reveal">
+      <div class="panel-head"><div><span class="eyebrow">Featured project</span><h2>Latest work</h2></div><a class="link-arrow" href="Portfolio.html">All projects <span>→</span></a></div>
+      <div class="feature">
+        <img src="Assets/Images/foundit-cover.jpg" alt="FoundIt app screenshots" loading="lazy">
+        <div>
+          <span class="chip">Android · 2026</span>
+          <h3>FoundIt: Campus Lost-and-Found</h3>
+          <p>An Android app where students report, search, and claim lost items on campus. It includes Google Authenticator 2FA, real-time alerts, and a term leaderboard that rewards students who return what they find.</p>
+          <div class="chips" style="margin-bottom:18px"><span class="chip plain">Kotlin</span><span class="chip plain">Jetpack Compose</span><span class="chip plain">Supabase</span><span class="chip plain">PostgreSQL</span></div>
+          <a class="btn btn-primary" href="Portfolio.html#p-foundit">See the case study</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel reveal" id="widgets">
+      <div class="panel-head"><div><span class="eyebrow">Beyond code</span><h2>Hobbies &amp; Interests</h2></div><p class="muted">Hover a panel to expand it</p></div>
+      <div class="card">
+        <p tabindex="0"><span class="label">Sports</span><img class="preview" src="Assets/Images/sports.png" alt=""></p>
+        <p tabindex="0"><span class="label">Gaming</span><img class="preview" src="Assets/Images/gaming.png" alt=""></p>
+        <p tabindex="0"><span class="label">Arts</span><img class="preview" src="Assets/Images/art.png" alt=""></p>
+      </div>
+    </section>
+
+    <section class="panel reveal">
+      <div class="panel-head"><div><span class="eyebrow">Who I am</span><h2>Intro / Mission / Vision</h2></div></div>
+      <div class="imv-grid">
+        <article class="info-card reveal reveal-d1"><h3>Introduction</h3><p>I'm Moses Anghelo V. Panganiban, a BS Computer Science student at CIIT working toward becoming a software engineer. I build software that is efficient, meaningful, and ready for the future, and I keep learning to improve my craft.</p></article>
+        <article class="info-card reveal reveal-d2"><h3>Mission</h3><p>To build strong foundations in computer science, sharpen my technical skills through real-world projects, and approach every opportunity with dedication, curiosity, and professionalism.</p></article>
+        <article class="info-card reveal reveal-d3"><h3>Vision</h3><p>To become a skilled software engineer who creates innovative, reliable technology that improves people's lives, growing continuously through creativity, discipline, and lifelong learning.</p></article>
+      </div>
+    </section>
+
+    <footer class="foot">
+      <div>© <span id="year"></span> Moses Anghelo V. Panganiban</div>
+      <div class="socials"><a href="https://github.com/selobanvill" target="_blank" rel="noopener">GitHub</a><a href="https://www.facebook.com/mosesanghelo.panganiban" target="_blank" rel="noopener">Facebook</a><a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=mosespanganiban1224@gmail.com" target="_blank" rel="noopener">Email</a></div>
+    </footer>
+  </main>
+</body>
+</html>
